@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="420" viewBox="0 0 560 420">
+  <defs>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="4" seed="12" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="4"/>
+    </filter>
+    <linearGradient id="brick" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1e9e6"/>
+      <stop offset=".48" stop-color="#d8d0cf"/>
+      <stop offset="1" stop-color="#b9b3b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="420" fill="#cbc5c4"/>
+  <g filter="url(#rough)" stroke="#595251" stroke-opacity=".64" stroke-width="3">
+    <g fill="url(#brick)">
+      <rect x="-18" y="0" width="124" height="54" rx="9"/>
+      <rect x="110" y="0" width="124" height="54" rx="9"/>
+      <rect x="238" y="0" width="124" height="54" rx="9"/>
+      <rect x="366" y="0" width="124" height="54" rx="9"/>
+      <rect x="494" y="0" width="124" height="54" rx="9"/>
+      <rect x="46" y="58" width="124" height="54" rx="9"/>
+      <rect x="174" y="58" width="124" height="54" rx="9"/>
+      <rect x="302" y="58" width="124" height="54" rx="9"/>
+      <rect x="430" y="58" width="124" height="54" rx="9"/>
+      <rect x="-18" y="116" width="124" height="54" rx="9"/>
+      <rect x="110" y="116" width="124" height="54" rx="9"/>
+      <rect x="238" y="116" width="124" height="54" rx="9"/>
+      <rect x="366" y="116" width="124" height="54" rx="9"/>
+      <rect x="494" y="116" width="124" height="54" rx="9"/>
+      <rect x="46" y="174" width="124" height="54" rx="9"/>
+      <rect x="174" y="174" width="124" height="54" rx="9"/>
+      <rect x="302" y="174" width="124" height="54" rx="9"/>
+      <rect x="430" y="174" width="124" height="54" rx="9"/>
+      <rect x="-18" y="232" width="124" height="54" rx="9"/>
+      <rect x="110" y="232" width="124" height="54" rx="9"/>
+      <rect x="238" y="232" width="124" height="54" rx="9"/>
+      <rect x="366" y="232" width="124" height="54" rx="9"/>
+      <rect x="494" y="232" width="124" height="54" rx="9"/>
+      <rect x="46" y="290" width="124" height="54" rx="9"/>
+      <rect x="174" y="290" width="124" height="54" rx="9"/>
+      <rect x="302" y="290" width="124" height="54" rx="9"/>
+      <rect x="430" y="290" width="124" height="54" rx="9"/>
+      <rect x="-18" y="348" width="124" height="54" rx="9"/>
+      <rect x="110" y="348" width="124" height="54" rx="9"/>
+      <rect x="238" y="348" width="124" height="54" rx="9"/>
+      <rect x="366" y="348" width="124" height="54" rx="9"/>
+      <rect x="494" y="348" width="124" height="54" rx="9"/>
+    </g>
+  </g>
+  <g opacity=".34" fill="#3d3938">
+    <circle cx="86" cy="38" r="2"/>
+    <circle cx="220" cy="26" r="1.8"/>
+    <circle cx="402" cy="44" r="2.3"/>
+    <circle cx="528" cy="87" r="2"/>
+    <circle cx="58" cy="145" r="1.7"/>
+    <circle cx="286" cy="154" r="2"/>
+    <circle cx="478" cy="207" r="1.9"/>
+    <circle cx="132" cy="260" r="2.2"/>
+    <circle cx="330" cy="310" r="1.8"/>
+    <circle cx="514" cy="378" r="2.1"/>
+  </g>
+</svg>
